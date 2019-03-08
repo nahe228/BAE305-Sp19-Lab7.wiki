@@ -10,3 +10,6 @@ The purpose of the following lab was to create an Arduino code that would succes
 - Robot Car
 - Black Electric Tape
 - Laptop that has Arduino Coding Capabilities
+# Assembly Procedure
+# Test Procedure
+# Discussion
