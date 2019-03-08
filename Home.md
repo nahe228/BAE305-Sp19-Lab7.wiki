@@ -13,4 +13,5 @@ The purpose of the following lab was to create an Arduino code that would succes
 # Assembly Procedure
 # Test Procedure
 # Test Results
+The results of the lab include successful programing and successful movement of the vehicle. The car successfully turned around the turn when moving either direction and successfully performed a U-turn when meeting the stop tape at the end of each side of the tape. This allowed the car to continuously run back and forth.
 # Discussion
