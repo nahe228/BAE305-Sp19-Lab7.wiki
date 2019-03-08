@@ -12,4 +12,5 @@ The purpose of the following lab was to create an Arduino code that would succes
 - Laptop that has Arduino Coding Capabilities
 # Assembly Procedure
 # Test Procedure
+# Test Results
 # Discussion
