@@ -11,11 +11,12 @@ The purpose of the following lab was to create an Arduino code that would succes
 - Black Electric Tape
 - A laptop that has Arduino Coding Capabilities
 # Assembly Procedure
-Using last week's lab deliverables as a reference, create an Arduino program that carries out the desired function. This should require the use of analog and digital read and write and will involve lots of trial and error to get the function running. 
+Using last week's lab deliverables as a reference, create an Arduino program that carries out the desired function. This should require the use of analog and digital read and write. Furhtermore, it will involve lots of trial and error to get the function running correctly. These trails included properly calibrating the output pulse width modulation (PWM) voltages.
 
 # Test Procedure
 After building a program that looks like it will carry out the appropriate function, load it on to the Arduino and place the RedBot on the black tape. If it does not complete the function properly, go back into the code and make any necessary changes. 
 
+The changes that were made primarily included modifications to the code that re-calibrated the PWM values. Once a running code was created, the remainder of the testing procedure consisted of a trial and error process with calibrations.
 # Test Results
 The results of the lab include successful programming and successful movement of the vehicle. The car successfully turned around the turn when moving either direction and successfully performed a U-turn when meeting the stop tape at the end of each side of the tape. This allowed the car to continuously run back and forth.
 
