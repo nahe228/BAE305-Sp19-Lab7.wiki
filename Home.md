@@ -15,7 +15,7 @@ Using last week's lab deliverables as a reference, create an Arduino program tha
 
 # Test Procedure
 After building a program that looks like it will carry out the appropriate function, load it on to the Arduino and place the RedBot on the black tape. If it does not complete the function properly, go back into the code and make any necessary changes. 
-![https://github.com/nahe228/BAE305-Sp19-Lab7/blob/master/IMG_0850.PNG]
+![](https://github.com/nahe228/BAE305-Sp19-Lab7/blob/master/IMG_0850.PNG)
 
 The changes that were made primarily included modifications to the code that re-calibrated the PWM values. Once a running code was created, the remainder of the testing procedure consisted of a trial and error process with calibrations.
 # Test Results
