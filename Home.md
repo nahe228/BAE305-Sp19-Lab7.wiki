@@ -25,7 +25,7 @@ The results of the lab include successful programming and successful movement of
 
 As seen by the following two pictures, the car was able to successfully produce a u-turn at the end of the tape:
 ![](https://github.com/nahe228/BAE305-Sp19-Lab7/blob/master/IMG_0847.PNG)
-![]()
+![](https://github.com/nahe228/BAE305-Sp19-Lab7/blob/master/IMG_0848.PNG)
 
 # Discussion
 The code that was created utilizes a logic that produces immediate motor responses by the vehicle when there are variations in the light sensor readings. In the following description, the logic behind the code will be explained:
