@@ -23,7 +23,7 @@ The results of the lab include successful programming and successful movement of
 
 [Click here](https://github.com/nahe228/BAE305-Sp19-Lab7/blob/master/Lab_7.ino) to view the exact code we wrote to achieve said function.
 
-As seen by the following two pictures, the car was able to successfully produce a u-turn at the end of the tape:
+As seen by the following two pictures, the car was able to successfully produce a u-turn at the end of the tape.
 
 ![](https://github.com/nahe228/BAE305-Sp19-Lab7/blob/master/IMG_0847.PNG)
 
