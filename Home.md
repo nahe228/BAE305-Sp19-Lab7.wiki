@@ -1,16 +1,28 @@
+## Lab 7
+***
+### By Julia Parker, Mollye Malone & Nicholas Henry
+### February 28, 2019
+
 # Summary
 The purpose of the following lab was to create an Arduino code that would successfully direct the motor vehicle around a U-shaped strip of black tape. This was succeeded by using the two light sensors on the front of the car and deriving a code that used the voltage values read from these lasers to direct the car. After creating a successful code, the car was able to repeatedly drive around the turn and turn around at each end of the tape.
 
 # Materials
 - Robot Car
 - Black Electric Tape
-- Laptop that has Arduino Coding Capabilities
+- A laptop that has Arduino Coding Capabilities
 # Assembly Procedure
+Using last week's lab deliverables as a reference, create an Arduino program that carries out the desired function. This should require the use of analog and digital read and write and will involve lots of trial and error to get the function running. 
 
 # Test Procedure
+After building a program that looks like it will carry out the appropriate function, load it on to the Arduino and place the RedBot on the black tape. If it does not complete the function properly, go back into the code and make any necessary changes. 
 
 # Test Results
-The results of the lab include successful programing and successful movement of the vehicle. The car successfully turned around the turn when moving either direction and successfully performed a U-turn when meeting the stop tape at the end of each side of the tape. This allowed the car to continuously run back and forth.
+The results of the lab include successful programming and successful movement of the vehicle. The car successfully turned around the turn when moving either direction and successfully performed a U-turn when meeting the stop tape at the end of each side of the tape. This allowed the car to continuously run back and forth.
+
+Below is the code we wrote to achieve said function:
+`
+        BAE305-Sp19-Lab7/Lab_7.ino
+      `
 
 # Discussion
 The logic behind the code:
