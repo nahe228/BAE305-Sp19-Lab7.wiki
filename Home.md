@@ -19,7 +19,7 @@ After building a program that looks like it will carry out the appropriate funct
 # Test Results
 The results of the lab include successful programming and successful movement of the vehicle. The car successfully turned around the turn when moving either direction and successfully performed a U-turn when meeting the stop tape at the end of each side of the tape. This allowed the car to continuously run back and forth.
 
-[Here](https://github.com/nahe228/BAE305-Sp19-Lab7/blob/master/Lab_7.ino) is the exact code we wrote to achieve said function.
+[Click here](https://github.com/nahe228/BAE305-Sp19-Lab7/blob/master/Lab_7.ino) to view the exact code we wrote to achieve said function.
 
 # Discussion
 The logic behind the code:
